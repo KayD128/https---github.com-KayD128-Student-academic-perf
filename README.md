@@ -1,4 +1,16 @@
-# Student-academic-perf
+# Student academic performance model
+
+This project explores the application of machine learning techniques to predict students' academic outcomes based on their demographic, socioeconomic and academic characteristics.
+
+The objective is to develop predictive models capable of classifying students into three academic outcome categories:
+
+Dropout: Students who discontinue their studies.
+
+Enrolled: Students who remain enrolled.
+
+Graduate: Students who successfully complete their studies.
+
+The project also investigates the factors associated with student academic outcomes and evaluates how different machine learning algorithms perform in predicting these outcomes.
 
 ## Information on each columns in the table
 - Marital status
